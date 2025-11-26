@@ -4,7 +4,7 @@
     </a>
 </p>
 
-# Komodo DeFi SDK for Flutter
+# Komodo DeFi SDK for Flutter Community Edition
 
 Komodo’s Flutter SDK lets you build cross-platform DeFi apps on top of the Komodo DeFi Framework (KDF) with a few lines of code. The SDK provides a high-level, batteries-included developer experience while still exposing the low-level framework and RPC methods when you need them.
 
